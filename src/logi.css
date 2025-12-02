@@ -1,0 +1,114 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+body {
+  min-height: 100vh;
+}
+
+.login-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* LEFT IMAGE */
+.login-image {
+  flex: 1;
+  background-image: url("./assets/mountain.jpg");
+  background-size: cover;
+  background-position: center;
+  filter: blur(0px); /* starts unblurred */
+  opacity: 0;
+  transform: translateX(-100px) scale(1.1);
+  animation: imageSlide 1.2s ease-out forwards;
+}
+
+/* Slide-in + expand animation */
+@keyframes imageSlide {
+  0% {
+    opacity: 0;
+    transform: translateX(-120px) scale(1.15);
+  }
+  50% {
+    opacity: 1;
+    transform: translateX(0px) scale(1.08);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0px) scale(1);
+  }
+}
+
+/* Form Side */
+.login-form-wrapper {
+  flex: 0.72;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  backdrop-filter: blur(6px); /* blur background behind form */
+  background: rgba(255, 255, 255, 0.4); /* slight white overlay */
+}
+
+.login-card {
+  width: 100%;
+  max-width: 380px;
+  padding: 2.5rem 2.75rem;
+  border-radius: 18px;
+  background: linear-gradient(145deg, #c7d7ea, #a8bfdc); /* blue gradient */
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* Title */
+.card-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 2rem;
+}
+
+/* Labels */
+.card-label {
+  display: block;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: white;
+  margin-bottom: 0.35rem;
+}
+
+/* Input Fields */
+.card-input {
+  width: 100%;
+  padding: 0.7rem 0.9rem;
+  border-radius: 8px;
+  border: none;
+  background: #f5f7fb;
+  font-size: 0.95rem;
+  margin-bottom: 1.3rem;
+}
+
+.card-input:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(56, 132, 255, 0.4);
+}
+
+/* Button */
+.card-button {
+  width: 100%;
+  padding: 0.9rem;
+  background: #1877f2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.card-button:hover {
+  background: #165ec9;
+}
+

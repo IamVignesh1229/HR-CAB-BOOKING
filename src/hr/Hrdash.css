@@ -1,0 +1,73 @@
+.cab-page {
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #f2f3f5;
+}
+
+.cab-title {
+  margin-bottom: 30px;
+  font-size: 32px;
+  color: #111;
+}
+
+.book-btn{
+  width: 320px;
+  background: #f9e90db3;
+  padding: 18px 20px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  transition: opacity 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+
+.view-btn {
+  width: 320px;
+  background: #85d70a;
+  padding: 18px 20px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  transition: opacity 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.book-btn {
+  margin-bottom: 20px;
+}
+
+.book-btn:hover,
+.view-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.16);
+}
+
+.card-hidden {
+  opacity: 0;
+  pointer-events: none;
+  transform: scale(0.97);
+}
+
+.cab-emoji {
+  font-size: 36px;
+}
+
+.cab-main-text {
+  font-size: 20px;
+  font-weight: 600;
+  color: #111;
+}
+
+.cab-sub-text {
+  font-size: 14px;
+  color: #555;
+}
